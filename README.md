@@ -21,7 +21,7 @@ Contact
 🎯 About The Project
 HydroForecast is a production-ready machine learning system that predicts water potability with 97.19% accuracy. It analyzes 20 chemical parameters in real-time to determine if water is safe for consumption, identifies contamination sources, and provides risk assessments through an intuitive web interface.
 
-GitHub Repository: [https://github.com/yourusername/HydroForecast]
+GitHub Repository: [(https://github.com/Sreeram0829/HydroForecast-AI-Powered-Water-Intelligence-System)]
 
 ✨ Key Features
 ✅ Real-time Prediction - Get water safety results in under 100ms
@@ -74,7 +74,7 @@ Target: is_safe (0 = unsafe, 1 = safe)
 
 📦 Installation
 1. Clone the Repository
-git clone https://github.com/yourusername/HydroForecast.git
+git clone https://github.com/Sreeram0829/HydroForecast-AI-Powered-Water-Intelligence-System.git
 cd HydroForecast
 
 2. Create Project Directory
@@ -134,7 +134,6 @@ HydroForecast_AI_Powered_Water_Intelligence_System/
 │   └── 📄 validation.py
 │
 ├── README.md
-
 
 
 💻 Usage
@@ -215,8 +214,8 @@ Distributed under the MIT License. See LICENSE file for more information.
 📧 Contact
 Project Maintainer: Chapala Sriram
 Email: ramsr0099@gmail.com
-GitHub: sree0829
-Project Link: https://github.com/yourusername/HydroForecast
+GitHub: Sreeram0829
+Project Link: [https://github.com/Sreeram0829/HydroForecast-AI-Powered-Water-Intelligence-System]
 
 🙏 Acknowledgments
 Dataset: MsSmartyPants for the water quality dataset
